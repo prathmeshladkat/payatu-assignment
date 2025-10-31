@@ -1,0 +1,13 @@
+.container {
+  display: "flex";
+  margin-bottom: 15px;
+}
+
+.line {
+  width: "2px";
+  background-color: "#ccc";
+  margin-right: "20px";
+  margin-left: "20px";
+
+  flex-shrink: 0;
+}

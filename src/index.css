@@ -1,0 +1,56 @@
+.app {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.main-comment {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.reply-container {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.line {
+  width: 2px;
+  background-color: #ccc;
+  margin-right: 20px;
+  margin-left: 20px;
+  flex-shrink: 0;
+}
+
+.line.clickable {
+  cursor: pointer;
+}
+
+.reply-content {
+  flex: 1;
+}
+
+.reply-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.author-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.reply-text {
+  color: #555;
+}
+
+.nested-replies {
+  margin-left: 10px;
+}
